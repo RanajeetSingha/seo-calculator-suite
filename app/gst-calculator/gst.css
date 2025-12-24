@@ -1,0 +1,42 @@
+.gst-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.gst-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.gst-result h2 {
+  font-weight: 700;
+}
+
+.operator {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.actual {
+  color: #1f4aff;
+}
+
+.gst {
+  color: #00a86b;
+}
+
+.gst-label {
+  color: #00a86b;
+}
+
+.total {
+  color: #1f4aff;
+}
+
+.total-label {
+  color: #1f4aff;
+}

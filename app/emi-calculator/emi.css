@@ -1,0 +1,65 @@
+.emi-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.value-box {
+  background: #e9fff5;
+  color: #00a86b;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.form-range::-webkit-slider-thumb {
+  background: #00a86b;
+}
+
+.result-list div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.legend {
+  font-size: 13px;
+  color: #666;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.dot.principal {
+  background: #e9edff;
+}
+
+.dot.interest {
+  background: #4f6ef7;
+}
+
+/* DONUT */
+.donut-ring {
+  fill: none;
+  stroke: #e9edff;
+  stroke-width: 3.5;
+}
+
+.donut-segment {
+  fill: none;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+.donut-segment.interest {
+  stroke: #4f6ef7;
+}
